@@ -282,7 +282,7 @@ Shu Fai Cheung <https://orcid.org/0000-0002-9871-9448>
 
 # Adapted from the help of lavaan::cfa()
 library(lavaan)
-#> This is lavaan 0.7-2
+#> This is lavaan 0.7-3
 #> lavaan is FREE software! Please report any bugs.
 mod <- "
 visual  =~ x1 + x2 + x3

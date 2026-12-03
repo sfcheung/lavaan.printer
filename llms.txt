@@ -1,6 +1,6 @@
 # `lavaan.printer`: Customize The Printout of `lavaan` Parameter Estimates
 
-(Version 0.1.2, updated on 2026-07-19, [release
+(Version 0.1.3, updated on 2026-12-08, [release
 history](https://sfcheung.github.io/lavaan.printer/news/index.html))
 
 This package includes helper functions for developers to customize the

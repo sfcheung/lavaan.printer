@@ -14,7 +14,7 @@ These are the packages used in this article:
 ``` r
 
 library(lavaan)
-#> This is lavaan 0.7-2
+#> This is lavaan 0.7-3
 #> lavaan is FREE software! Please report any bugs.
 library(lavaan.printer)
 ```
