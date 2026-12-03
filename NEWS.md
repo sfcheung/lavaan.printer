@@ -1,3 +1,11 @@
+# lavaan.printer 0.1.3
+
+## Miscellaneous
+
+- Fix a test to prepare for the forthcoming
+  `lavaan` 0.7-4.
+  (0.1.3)
+
 # lavaan.printer 0.1.2
 
 ## Miscellaneous

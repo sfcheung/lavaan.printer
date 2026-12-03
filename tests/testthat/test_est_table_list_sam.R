@@ -67,7 +67,7 @@ model <- '
     y6 ~~ y8
 '
 
-fit <- sam(model, data = PoliticalDemocracy,
+fit <- sam(model, data = PoliticalDemocracy, se = "twostep",
            mm.list = list(ind = "ind60", dem = c("dem60", "dem65")))
 est <- parameterEstimates(fit,
                           standardized = TRUE,
