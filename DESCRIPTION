@@ -1,6 +1,6 @@
 Package: lavaan.printer
 Title: Helper Functions for Printing 'lavaan' Outputs
-Version: 0.1.2
+Version: 0.1.3
 Authors@R:
     c(person(given = "Shu Fai",
              family = "Cheung",
@@ -32,4 +32,4 @@ Config/testthat/edition: 3
 URL: https://sfcheung.github.io/lavaan.printer/
 BugReports: https://github.com/sfcheung/lavaan.printer/issues
 VignetteBuilder: knitr
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.1
